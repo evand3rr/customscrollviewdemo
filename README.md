@@ -1,16 +1,14 @@
-# customscrollviewdemo
+## CustomScrollView Class
 
-A new Flutter project.
+The CustomScrollView widget lets you supply slivers directly to create various custom scrolling effects such as lists, grids and expanding headers.
 
-## Getting Started
+# How to run
 
-This project is a starting point for a Flutter application.
+Inside the folder/reposritory, run the command 'flutter run' and open the available device to see the app on the screen.
 
-A few resources to get you started if this is your first Flutter project:
+# Attributes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+In my App, the CustomScrollView widget was comprised of lists and grids which used the slivers SliverList and SliverGrid to create a custom scrolling effect.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+
