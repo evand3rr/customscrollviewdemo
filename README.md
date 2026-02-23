@@ -10,5 +10,6 @@ Inside the folder/reposritory, run the command 'flutter run' and open the availa
 
 In my App, the CustomScrollView widget was comprised of lists and grids which used the slivers SliverList and SliverGrid to create a custom scrolling effect.
 
+# Screenshot of CustomScrolView Widget
 
-
+![CustomScrollView Widget](<customscrollview image.jpg>)
